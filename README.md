@@ -40,6 +40,7 @@
 - [Changelog](#-changelog)
 - [Contribuir](#-contribuir)
 - [Curiosidad: candidato a PowerToys](#-curiosidad-candidato-natural-a-microsoft-powertoys)
+- [Apoyar el proyecto](#-te-ha-ahorrado-horas-de-trabajo)
 - [Licencia](#-licencia)
 - [Autor y Créditos](#-autor-y-créditos)
 
@@ -405,6 +406,16 @@ El issue [PowerToys #45267](https://github.com/microsoft/PowerToys/issues/45267)
 | WinUI 3 / Markdig | No usado — arquitectura propia (Rust + Tauri v2 + `markdown-it`), no es una limitación funcional |
 
 Las diferencias de arquitectura (Tauri en vez de WinUI 3, `markdown-it` en vez de Markdig) no son carencias — son otra forma válida de resolver el mismo problema, ya con una implementación real y funcionando.
+
+---
+
+## ☕ ¿Te ha ahorrado horas de trabajo?
+
+Esta aplicación es y seguirá siendo **100 % gratuita y de código abierto**. Si te ha resultado útil, ayudas muchísimo dejando una **⭐ estrella en GitHub** o compartiéndola con alguien a quien le venga bien.
+
+Y si sientes que has encontrado el lector y editor de Markdown de tu vida, te está ahorrando muchas horas de trabajo, estás deseando agradecérselo al programador… y no puedes evitar pulsarlo 😄:
+
+[![Donar con PayPal](https://img.shields.io/badge/Donar-PayPal-00457C?style=flat&logo=paypal&logoColor=white)](https://www.paypal.com/donate?hosted_button_id=J5DXQN5VCBTVE)
 
 ---
 

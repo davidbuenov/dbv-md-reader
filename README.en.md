@@ -39,6 +39,7 @@
 - [Changelog](#-changelog)
 - [Contributing](#-contributing)
 - [Fun fact: a natural fit for Microsoft PowerToys](#-fun-fact-a-natural-fit-for-microsoft-powertoys)
+- [Support the project](#-did-this-app-save-you-hours-of-work)
 - [License](#-license)
 - [Author & Credits](#-author--credits)
 
@@ -404,6 +405,16 @@ Want to propose a change or fix a bug? Contributions go through fork + Pull Requ
 | WinUI 3 / Markdig | Not used — own architecture (Rust + Tauri v2 + `markdown-it`), not a functional limitation |
 
 The architectural differences (Tauri instead of WinUI 3, `markdown-it` instead of Markdig) aren't shortcomings — they're another valid way of solving the same problem, already implemented and working.
+
+---
+
+## ☕ Did this app save you hours of work?
+
+This app is and will always remain **100% free and open source**. If you found it useful, you help a ton by leaving a **⭐ star on GitHub** or sharing it with someone who could use it.
+
+And if you feel you've found the Markdown reader & editor of your life, it's saving you hours of work, you can't wait to thank the developer… and simply can't resist clicking it 😄:
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=flat&logo=paypal&logoColor=white)](https://www.paypal.com/donate?hosted_button_id=J5DXQN5VCBTVE)
 
 ---
 
